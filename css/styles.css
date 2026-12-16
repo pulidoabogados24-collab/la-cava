@@ -267,3 +267,26 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
   .steps li { flex-direction: column; }
   .marquee span { font-size: 1.4rem; }
 }
+
+/* Aviso de mayoría de edad: discreto, no bloquea */
+.aviso {
+  display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;
+  background: var(--navy-deep);
+  border-bottom: 1px solid var(--line);
+  padding: 0.6rem 1rem;
+  font-size: 0.85rem;
+  color: #D7E3F0;
+}
+.aviso[hidden] { display: none; }
+.aviso p { margin: 0; }
+.aviso button {
+  flex: none;
+  min-height: 2.75rem;
+  padding: 0.4rem 1rem;
+  background: transparent;
+  color: var(--yellow);
+  border: 2px solid var(--yellow);
+  border-radius: var(--r-pill);
+  font-weight: 700;
+  cursor: pointer;
+}
