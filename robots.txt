@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://la-cava-cervecera.vercel.app/sitemap.xml
+Sitemap: https://la-cava-4mtg.vercel.app/sitemap.xml
