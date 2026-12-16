@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="La Cava Cervecera">
+  <circle cx="200" cy="200" r="196" fill="#F5B800"/>
+  <circle cx="200" cy="200" r="184" fill="#111D2C"/>
+  <circle cx="200" cy="105" r="48" fill="#F5B800"/>
+  <g transform="translate(200 105) scale(0.5) translate(-50 -50)" fill="none" stroke="#111D2C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="22" y="46" width="56" height="12" rx="3"/>
+    <path d="M26 58v18a4 4 0 0 0 4 4h40a4 4 0 0 0 4-4V58"/>
+    <path d="M44 68h12"/>
+    <path d="M36 46V30a5 5 0 0 1 10 0v16M46 46V24a5 5 0 0 1 10 0v22M56 46V32a5 5 0 0 1 10 0v14"/>
+  </g>
+  <text x="200" y="222" text-anchor="middle" fill="#FFFFFF" font-family="Anton, Impact, 'Arial Narrow', sans-serif" font-size="74">LA CAVA</text>
+  <text x="200" y="258" text-anchor="middle" fill="#F5B800" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="9">CERVECERA</text>
+  <rect x="110" y="276" width="180" height="2" fill="#8DCBFF"/>
+  <text x="200" y="304" text-anchor="middle" fill="#8DCBFF" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="12" letter-spacing="2">PEDIDOS · LLAMADAS Y WHATSAPP</text>
+  <text x="200" y="338" text-anchor="middle" fill="#FFFFFF" font-family="Anton, Impact, 'Arial Narrow', sans-serif" font-size="30">312 416 8764</text>
+</svg>

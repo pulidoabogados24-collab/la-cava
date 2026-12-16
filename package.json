@@ -1,0 +1,10 @@
+{
+  "name": "la-cava-cervecera",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Página de pedidos de La Cava Cervecera, Villavicencio",
+  "scripts": {
+    "test": "node --test"
+  }
+}
